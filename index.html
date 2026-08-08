@@ -1,0 +1,47 @@
+<meta charset="utf-8" />
+<meta
+  name="viewport"
+  content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover"
+/>
+<title>Andrey Bikepacking — Map</title>
+
+<!-- Leaflet: lightweight map library with native pinch-to-zoom on touch devices -->
+<link
+  rel="stylesheet"
+  href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+  integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+  crossorigin=""
+/>
+<link rel="stylesheet" href="styles.css" />
+
+<div id="map"></div>
+
+<!-- Heads-up display: current zoom + how much detail is showing -->
+<div id="hud" class="panel">
+  <div class="hud-row">
+    <span class="hud-label">Zoom</span>
+    <span id="hud-zoom" class="hud-value">—</span>
+  </div>
+  <div class="hud-row">
+    <span class="hud-label">Detail</span>
+    <span id="hud-detail" class="hud-value">—</span>
+  </div>
+</div>
+
+<!-- First-run hint pointing at the requested gesture -->
+<div id="hint" class="hint">
+  <span class="hint-icon">🤏</span>
+  Pinch to zoom — spread two fingers to get closer and reveal more detail
+</div>
+
+<!-- Jump to the rider's current location (great on a phone) -->
+<button id="locate" class="locate-btn" title="Find my location" aria-label="Find my location">
+  ◎
+</button>
+
+<script
+  src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+  integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+  crossorigin=""
+></script>
+<script src="app.js"></script>
